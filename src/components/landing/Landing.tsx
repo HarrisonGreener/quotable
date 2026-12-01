@@ -4,6 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { TradeSearchHero } from "@/components/TradeSearchHero";
 import { HeroDemo } from "@/components/landing/HeroDemo";
+import { TimeSaved } from "@/components/landing/TimeSaved";
 import { LANDING_FAQ } from "@/seo/meta";
 import { EARLY_ACCESS, OFFER } from "@/config/offer";
 
@@ -121,6 +122,9 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
             </ul>
           </div>
         </section>
+
+        {/* ── The time it gives back ─────────────────────────────────────── */}
+        <TimeSaved />
 
         {/* ── One job, start to finish (a real sequence, so it reads as one) ─ */}
         <section className="px-4 py-24 sm:py-32">
