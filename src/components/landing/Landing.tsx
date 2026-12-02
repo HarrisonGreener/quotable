@@ -110,9 +110,9 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
 
         {/* ── Where the prices come from ─────────────────────────────────── */}
         <section className="border-y border-border bg-card/60 px-4">
-          <div className="container mx-auto py-6 flex flex-col md:flex-row md:items-center gap-3 md:gap-10">
-            <p className="text-sm text-muted-foreground md:w-56 shrink-0">Prices checked live at</p>
-            <ul className="flex flex-wrap gap-x-10 gap-y-2 font-heading text-lg sm:text-xl text-primary">
+          <div className="container mx-auto py-6 flex flex-col md:flex-row items-center justify-center gap-3 md:gap-10 text-center">
+            <p className="text-sm text-muted-foreground shrink-0">Prices checked live at</p>
+            <ul className="flex flex-wrap justify-center gap-x-10 gap-y-2 font-heading text-lg sm:text-xl text-primary">
               <li>Toolstation</li>
               <li>Wickes</li>
               <li>Travis Perkins</li>
