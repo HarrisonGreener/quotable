@@ -45,8 +45,8 @@ export const LANDING_FAQ: [string, string][] = [
 
 export const landingMeta = (): PageMeta => ({
   path: "/",
-  title: "Quotable: quoting software for UK tradespeople, with live material prices",
-  description: "Type the job and get a priced quote: materials priced live at UK merchants, labour at your rate, a link your customer can accept and pay. Invoicing and scheduling included. Early access: first 3 months free.",
+  title: "Quotable: quoting and invoicing software for UK tradespeople",
+  description: "Describe the job and get a priced quote with live UK merchant prices, then book it in, invoice it and keep your VAT straight. First 3 months free.",
   jsonLd: [
     ORG,
     {
