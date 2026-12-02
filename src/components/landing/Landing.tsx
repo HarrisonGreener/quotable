@@ -274,6 +274,25 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
           </div>
         </section>
 
+        {/* ── Who's behind it: one person, in plain words ───────────────── */}
+        <section className="px-4 pb-24 sm:pb-32">
+          <div className="container mx-auto max-w-3xl border-l-4 border-accent pl-6 sm:pl-10">
+            <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Who's behind it</p>
+            <p className="mt-4 font-heading text-2xl sm:text-3xl leading-snug text-primary">
+              Quotable is built and run by one person, not a big software company.
+            </p>
+            <p className="mt-5 text-lg leading-relaxed text-foreground/80">
+              I trained in carpentry before I moved into design and development, and I watched someone close to me spend their
+              evenings writing quotes after a full day's work, often for jobs they didn't win. Quotable is built to give that time back.
+            </p>
+            <p className="mt-4 text-lg leading-relaxed text-foreground/80">
+              Every message to <a href="mailto:support@quotable.uk" className="underline underline-offset-4 hover:text-primary">support@quotable.uk</a> comes
+              straight to me, and what you tell me shapes what gets built next.
+            </p>
+            <p className="mt-6 font-heading text-primary">Harry, founder</p>
+          </div>
+        </section>
+
         {/* ── Questions (mirrors the FAQ structured data) ──────────────── */}
         <section className="px-4 pb-24 sm:pb-32">
           <div className="container mx-auto grid lg:grid-cols-[1fr_2fr] gap-10 lg:gap-16">
