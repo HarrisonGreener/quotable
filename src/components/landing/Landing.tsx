@@ -198,21 +198,24 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
           </div>
         </section>
 
-        {/* ── The quote itself, on the bench: image runs to the edge ─────── */}
-        <section className="grid md:grid-cols-2 bg-card border-y border-border">
-          <img
-            src="/img/quote-on-the-workbench.webp"
-            alt="A phone showing a finished Quotable quote, on a workbench beside a tape measure, pencil, spirit level and notepad"
-            width={1400} height={1400} loading="lazy" decoding="async"
-            className="block w-full h-full max-h-[44rem] object-cover"
-          />
-          <div className="px-6 sm:px-12 lg:px-20 py-16 md:py-0 flex flex-col justify-center">
-            <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-primary max-w-md">Every line priced. Every price linked.</h2>
-            <p className="mt-5 text-lg text-foreground/75 max-w-md">
+        {/* ── The quote itself, on the bench: photo fades into navy ──────── */}
+        <section className="grid md:grid-cols-2 bg-primary text-white">
+          <div className="relative">
+            <img
+              src="/img/quotable-quote-on-a-workbench.webp"
+              alt="A phone showing a finished Quotable quote, on a workbench beside a tape measure, pencil, spirit level and notepad"
+              width={1400} height={1400} loading="lazy" decoding="async"
+              className="block w-full h-full max-h-[46rem] object-cover"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent md:bg-gradient-to-r md:from-transparent md:via-transparent md:to-primary" />
+          </div>
+          <div className="px-6 sm:px-12 lg:px-20 pb-16 pt-6 md:py-0 flex flex-col justify-center">
+            <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-white max-w-md">Every line priced. Every price linked.</h2>
+            <p className="mt-5 text-lg text-white/80 max-w-md">
               Each material is priced from the merchant's own product page, with a link so you can check it. Labour is worked out at
               your rate. You check it, change what you like, and send.
             </p>
-            <p className="mt-4 text-lg text-foreground/75 max-w-md">
+            <p className="mt-4 text-lg text-white/80 max-w-md">
               When they accept, book it in. When it's done, turn it into an invoice. Nothing typed twice.
             </p>
           </div>
