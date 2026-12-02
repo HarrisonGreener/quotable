@@ -108,21 +108,6 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
           </div>
         </section>
 
-        {/* ── Where the prices come from ─────────────────────────────────── */}
-        <section className="border-y border-border bg-card/60 px-4">
-          <div className="container mx-auto py-6 flex flex-col md:flex-row items-center justify-center gap-3 md:gap-10 text-center">
-            <p className="text-sm text-muted-foreground shrink-0">Prices checked live at</p>
-            <ul className="flex flex-wrap justify-center gap-x-10 gap-y-2 font-heading text-lg sm:text-xl text-primary">
-              <li>Toolstation</li>
-              <li>Wickes</li>
-              <li>Travis Perkins</li>
-              <li className="text-muted-foreground font-normal font-sans text-base self-center" style={{ fontStretch: "100%" }}>
-                and your own price list
-              </li>
-            </ul>
-          </div>
-        </section>
-
         {/* ── The promise, as a real moment: edge to edge ───────────────── */}
         <section className="relative isolate overflow-hidden bg-primary">
           <img
@@ -195,6 +180,21 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
                 <span className="text-white/50"> and more.</span>
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* ── Where the prices come from ─────────────────────────────────── */}
+        <section className="bg-background px-4">
+          <div className="container mx-auto py-8 sm:py-10 flex flex-col md:flex-row items-center justify-center gap-3 md:gap-10 text-center">
+            <p className="text-sm text-muted-foreground shrink-0">Prices checked live at</p>
+            <ul className="flex flex-wrap justify-center gap-x-10 gap-y-2 font-heading text-lg sm:text-xl text-primary">
+              <li>Toolstation</li>
+              <li>Wickes</li>
+              <li>Travis Perkins</li>
+              <li className="text-muted-foreground font-normal font-sans text-base self-center" style={{ fontStretch: "100%" }}>
+                and your own price list
+              </li>
+            </ul>
           </div>
         </section>
 
