@@ -117,10 +117,12 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
             src="/img/quote-on-the-way-to-the-van.webp"
             alt="A tradesperson sending a quote from his phone as he walks back to his van after seeing a job"
             width={1264} height={848} loading="lazy" decoding="async"
-            className="absolute inset-0 -z-10 h-full w-full object-cover object-[60%_center]"
+            className="block h-72 sm:h-96 w-full object-cover object-[62%_center] md:absolute md:inset-0 md:-z-10 md:h-full"
           />
-          <div className="absolute inset-0 -z-10 bg-gradient-to-t from-primary via-primary/55 to-transparent md:bg-gradient-to-r md:from-primary/90 md:via-primary/40 md:to-transparent" />
-          <div className="container mx-auto px-4 min-h-[34rem] md:min-h-[40rem] flex items-end md:items-center py-12 md:py-20">
+          {/* phones: photo on top, a short fade into the navy text below; desktop: words over the photo */}
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-72 sm:h-96 bg-gradient-to-t from-primary via-transparent to-transparent md:hidden" />
+          <div className="pointer-events-none hidden md:block absolute inset-0 -z-10 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent" />
+          <div className="container mx-auto px-4 md:min-h-[40rem] flex md:items-center pt-2 pb-14 md:py-20">
             <div className="max-w-md text-white">
               <h2 className="text-3xl sm:text-[2.9rem] leading-[1.05] text-white">Quote sent before you've reached the van.</h2>
               <p className="mt-5 text-lg text-white/85">
