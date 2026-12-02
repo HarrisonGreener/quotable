@@ -123,24 +123,23 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
           </div>
         </section>
 
-        {/* ── The promise, as a real moment ──────────────────────────────── */}
-        <section className="px-4 pt-24 sm:pt-32">
-          <div className="container mx-auto grid lg:grid-cols-[1.35fr_1fr] gap-10 lg:gap-14 items-center">
-            <figure className="overflow-hidden rounded-md shadow-lg">
-              <img
-                src="/img/quote-on-the-way-to-the-van.webp"
-                alt="A tradesperson walking from a terraced house to his van, checking his phone"
-                width={1264} height={848} loading="lazy" decoding="async"
-                className="w-full h-auto block"
-              />
-            </figure>
-            <div>
-              <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-primary">Quote sent before you've reached the van.</h2>
-              <p className="mt-5 text-lg text-foreground/75 max-w-md">
+        {/* ── The promise, as a real moment: edge to edge ───────────────── */}
+        <section className="relative isolate overflow-hidden bg-primary">
+          <img
+            src="/img/quote-on-the-way-to-the-van.webp"
+            alt="A tradesperson sending a quote from his phone as he walks back to his van after seeing a job"
+            width={1264} height={848} loading="lazy" decoding="async"
+            className="absolute inset-0 -z-10 h-full w-full object-cover object-[60%_center]"
+          />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-t from-primary via-primary/55 to-transparent md:bg-gradient-to-r md:from-primary/90 md:via-primary/40 md:to-transparent" />
+          <div className="container mx-auto px-4 min-h-[34rem] md:min-h-[40rem] flex items-end md:items-center py-12 md:py-20">
+            <div className="max-w-md text-white">
+              <h2 className="text-3xl sm:text-[2.9rem] leading-[1.05] text-white">Quote sent before you've reached the van.</h2>
+              <p className="mt-5 text-lg text-white/85">
                 You've just seen the job. Say what it needs into your phone on the way out, check the lines, and it's in your
                 customer's inbox while the job's still fresh in their mind. No notepad, no kitchen table at 10pm.
               </p>
-              <p className="mt-4 text-lg text-foreground/75 max-w-md">The first proper quote often wins the work.</p>
+              <p className="mt-4 text-lg font-semibold text-white">The first proper quote often wins the work.</p>
             </div>
           </div>
         </section>
@@ -167,17 +166,15 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
           </div>
         </section>
 
+        <img
+          src="/img/electrician-on-site.webp"
+          alt="An electrician fitting a socket in a terraced house on a rainy day, his van parked outside"
+          width={1264} height={848} loading="lazy" decoding="async"
+          className="block w-full h-[22rem] sm:h-[30rem] lg:h-[36rem] object-cover object-[45%_30%]"
+        />
         {/* ── Trades, set as type ────────────────────────────────────────── */}
         <section className="px-4 py-24 sm:py-28 bg-primary text-primary-foreground">
           <div className="container mx-auto">
-            <figure className="mb-14 sm:mb-20 overflow-hidden rounded-md">
-              <img
-                src="/img/electrician-on-site.webp"
-                alt="An electrician fitting a socket in a terraced house on a rainy day, his van parked outside"
-                width={1264} height={600} loading="lazy" decoding="async"
-                className="w-full h-auto block"
-              />
-            </figure>
             <div className="grid lg:grid-cols-[1fr_2fr] gap-10 lg:gap-16">
               <div>
                 <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-white">Made for the trades</h2>
@@ -198,6 +195,26 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
                 <span className="text-white/50"> and more.</span>
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* ── The quote itself, on the bench: image runs to the edge ─────── */}
+        <section className="grid md:grid-cols-2 bg-card border-y border-border">
+          <img
+            src="/img/quote-on-the-workbench.webp"
+            alt="A phone showing a finished Quotable quote, on a workbench beside a tape measure, pencil, spirit level and notepad"
+            width={1400} height={1400} loading="lazy" decoding="async"
+            className="block w-full h-full max-h-[44rem] object-cover"
+          />
+          <div className="px-6 sm:px-12 lg:px-20 py-16 md:py-0 flex flex-col justify-center">
+            <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-primary max-w-md">Every line priced. Every price linked.</h2>
+            <p className="mt-5 text-lg text-foreground/75 max-w-md">
+              Each material is priced from the merchant's own product page, with a link so you can check it. Labour is worked out at
+              your rate. You check it, change what you like, and send.
+            </p>
+            <p className="mt-4 text-lg text-foreground/75 max-w-md">
+              When they accept, book it in. When it's done, turn it into an invoice. Nothing typed twice.
+            </p>
           </div>
         </section>
 
