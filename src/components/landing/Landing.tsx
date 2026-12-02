@@ -94,6 +94,9 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
                 Describe the work in your own words. Quotable lists the materials, finds today's price
                 for each one at UK merchants and works out your labour, ready to send in about a minute.
               </p>
+              <p className="mt-3 text-lg text-foreground/80 max-w-[34rem]">
+                Then book the job in, invoice it and keep your VAT straight, all in the same app.
+              </p>
               <div className="mt-9 flex flex-col sm:flex-row gap-3 sm:items-center">
                 <Button asChild variant="accent" size="lg" className="h-12 px-7 text-base">
                   <Link to="/auth">{OFFER.button}</Link>
@@ -221,10 +224,54 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
           </div>
         </section>
 
+        {/* ── After the quote: invoicing, scheduling, tax ─────────────────── */}
+        <section className="px-4 pt-24 sm:pt-32">
+          <div className="container mx-auto">
+            <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-primary max-w-2xl">And everything after the quote</h2>
+            <p className="mt-4 text-lg text-foreground/75 max-w-xl">
+              The quote is where it starts. Quotable also runs your diary, your invoices and your VAT, so you're not paying for three
+              apps or keeping a spreadsheet on the side.
+            </p>
+            <div className="mt-12 grid gap-6 md:grid-cols-3">
+              {[
+                {
+                  name: "Invoicing",
+                  line: "The accepted quote becomes the invoice in one click.",
+                  points: ["Branded PDF with your logo and bank details", "A pay-now link through your own payment provider", "Paid, pending and overdue, all in one list"],
+                  to: "/invoicing-software", link: "More on invoicing",
+                },
+                {
+                  name: "Scheduling",
+                  line: "Drag an accepted quote onto the calendar and it's booked in.",
+                  points: ["Book by the hour or by the day", "Colour-coded: quoted, booked, done, paid, overdue", "Payment windows shaded, so you know who to chase"],
+                  to: "/job-management-software", link: "More on scheduling",
+                },
+                {
+                  name: "Tax and VAT",
+                  line: "VAT is worked out on every line, and the totals are kept for you.",
+                  points: ["Quarterly VAT and profit reports", "Exports for Xero, QuickBooks and FreeAgent", "Records ready for Making Tax Digital software"],
+                  to: "/guides/making-tax-digital-for-tradespeople", link: "Making Tax Digital explained",
+                },
+              ].map((p) => (
+                <article key={p.name} className="flex flex-col rounded-md border border-border bg-card p-7 sm:p-8 shadow-sm">
+                  <h3 className="font-heading text-2xl text-primary">{p.name}</h3>
+                  <p className="mt-3 text-[1.05rem] leading-relaxed text-foreground/85">{p.line}</p>
+                  <ul className="mt-5 space-y-2.5 text-[0.98rem] text-foreground/80">
+                    {p.points.map((pt) => (
+                      <li key={pt} className="flex gap-2.5"><span aria-hidden className="mt-[0.55rem] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />{pt}</li>
+                    ))}
+                  </ul>
+                  <Link to={p.to} className="mt-auto pt-6 text-sm font-semibold text-primary underline underline-offset-4 decoration-border hover:decoration-primary">{p.link}</Link>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ── What's in it ──────────────────────────────────────────────── */}
         <section className="px-4 py-24 sm:py-32">
           <div className="container mx-auto">
-            <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-primary max-w-2xl">What's in it</h2>
+            <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-primary max-w-2xl">Everything that's included</h2>
             <div className="mt-12 grid gap-12 md:grid-cols-3 md:gap-10">
               {FEATURES.map((f) => (
                 <div key={f.group}>
@@ -289,7 +336,7 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
               Every message to <a href="mailto:support@quotable.uk" className="underline underline-offset-4 hover:text-primary">support@quotable.uk</a> comes
               straight to me, and what you tell me shapes what gets built next.
             </p>
-            <p className="mt-6 font-heading text-primary">Harry, founder</p>
+            <p className="mt-6 font-heading text-primary">Harrison, founder</p>
           </div>
         </section>
 
