@@ -123,6 +123,28 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
           </div>
         </section>
 
+        {/* ── The promise, as a real moment ──────────────────────────────── */}
+        <section className="px-4 pt-24 sm:pt-32">
+          <div className="container mx-auto grid lg:grid-cols-[1.35fr_1fr] gap-10 lg:gap-14 items-center">
+            <figure className="overflow-hidden rounded-md shadow-lg">
+              <img
+                src="/img/quote-on-the-way-to-the-van.webp"
+                alt="A tradesperson walking from a terraced house to his van, checking his phone"
+                width={1264} height={848} loading="lazy" decoding="async"
+                className="w-full h-auto block"
+              />
+            </figure>
+            <div>
+              <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-primary">Quote sent before you've reached the van.</h2>
+              <p className="mt-5 text-lg text-foreground/75 max-w-md">
+                You've just seen the job. Say what it needs into your phone on the way out, check the lines, and it's in your
+                customer's inbox while the job's still fresh in their mind. No notepad, no kitchen table at 10pm.
+              </p>
+              <p className="mt-4 text-lg text-foreground/75 max-w-md">The first proper quote often wins the work.</p>
+            </div>
+          </div>
+        </section>
+
         {/* ── The time it gives back ─────────────────────────────────────── */}
         <TimeSaved />
 
@@ -148,6 +170,14 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
         {/* ── Trades, set as type ────────────────────────────────────────── */}
         <section className="px-4 py-24 sm:py-28 bg-primary text-primary-foreground">
           <div className="container mx-auto">
+            <figure className="mb-14 sm:mb-20 overflow-hidden rounded-md">
+              <img
+                src="/img/electrician-on-site.webp"
+                alt="An electrician fitting a socket in a terraced house on a rainy day, his van parked outside"
+                width={1264} height={600} loading="lazy" decoding="async"
+                className="w-full h-auto block"
+              />
+            </figure>
             <div className="grid lg:grid-cols-[1fr_2fr] gap-10 lg:gap-16">
               <div>
                 <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-white">Made for the trades</h2>
