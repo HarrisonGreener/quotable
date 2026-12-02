@@ -112,7 +112,8 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
         </section>
 
         {/* ── The promise, as a real moment: edge to edge ───────────────── */}
-        <section className="relative isolate overflow-hidden bg-primary">
+        <section className="bg-primary">
+          <div className="relative isolate overflow-hidden mx-auto max-w-[1440px]">
           <img
             src="/img/quote-on-the-way-to-the-van.webp"
             alt="A tradesperson sending a quote from his phone as he walks back to his van after seeing a job"
@@ -131,6 +132,10 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
               </p>
               <p className="mt-4 text-lg font-semibold text-white">The first proper quote often wins the work.</p>
             </div>
+          </div>
+            {/* big screens: the photo stops at 1440 px and fades into the navy either side */}
+            <div className="pointer-events-none -z-10 hidden min-[1440px]:block absolute inset-y-0 left-0 w-40 bg-gradient-to-r from-primary to-transparent" />
+            <div className="pointer-events-none -z-10 hidden min-[1440px]:block absolute inset-y-0 right-0 w-40 bg-gradient-to-l from-primary to-transparent" />
           </div>
         </section>
 
@@ -156,12 +161,19 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
           </div>
         </section>
 
+        <div className="bg-primary">
+          <div className="relative mx-auto max-w-[1440px]">
         <img
           src="/img/electrician-on-site.webp"
           alt="An electrician fitting a socket in a terraced house on a rainy day, his van parked outside"
           width={1264} height={848} loading="lazy" decoding="async"
           className="block w-full h-[22rem] sm:h-[30rem] lg:h-[36rem] object-cover object-[45%_30%]"
         />
+            {/* big screens: the photo stops at 1440 px and fades into the navy either side */}
+            <div className="pointer-events-none hidden min-[1440px]:block absolute inset-y-0 left-0 w-40 bg-gradient-to-r from-primary to-transparent" />
+            <div className="pointer-events-none hidden min-[1440px]:block absolute inset-y-0 right-0 w-40 bg-gradient-to-l from-primary to-transparent" />
+          </div>
+        </div>
         {/* ── Trades, set as type ────────────────────────────────────────── */}
         <section className="px-4 py-24 sm:py-28 bg-primary text-primary-foreground">
           <div className="container mx-auto">
@@ -204,7 +216,8 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
         </section>
 
         {/* ── The quote itself, on the bench: photo fades into navy ──────── */}
-        <section className="grid md:grid-cols-2 bg-primary text-white">
+        <section className="bg-primary text-white">
+          <div className="grid md:grid-cols-2 mx-auto max-w-[1440px]">
           <div className="relative">
             <img
               src="/img/quotable-quote-on-a-workbench.webp"
@@ -213,6 +226,7 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
               className="block w-full h-full max-h-[46rem] object-cover"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent md:bg-gradient-to-r md:from-transparent md:via-transparent md:to-primary" />
+              <div className="pointer-events-none hidden min-[1440px]:block absolute inset-y-0 left-0 w-40 bg-gradient-to-r from-primary to-transparent" />
           </div>
           <div className="px-6 sm:px-12 lg:px-20 pb-16 pt-6 md:py-0 flex flex-col justify-center">
             <h2 className="text-3xl sm:text-[2.75rem] leading-tight text-white max-w-md">Every line priced. Every price linked.</h2>
@@ -223,6 +237,7 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
             <p className="mt-4 text-lg text-white/80 max-w-md">
               When they accept, book it in. When it's done, turn it into an invoice. Nothing typed twice.
             </p>
+          </div>
           </div>
         </section>
 
