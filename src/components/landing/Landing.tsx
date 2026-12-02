@@ -290,7 +290,7 @@ const LandingBody = ({ handleSubscribe, subLoading }: { handleSubscribe: (plan: 
         </section>
 
         {/* ── Pricing: one sheet ────────────────────────────────────────── */}
-        <section id="pricing" className="px-4 pb-24 sm:pb-32 scroll-mt-24">
+        <section id="pricing" className="mb-24 sm:mb-32 px-4 py-20 sm:py-28 bg-primary scroll-mt-24">
           <div className="container mx-auto">
             <div className="rounded-md border border-border bg-card shadow-md grid md:grid-cols-[1.2fr_1fr_1fr]">
               <div className="p-8 sm:p-10 border-b md:border-b-0 md:border-r border-border">
